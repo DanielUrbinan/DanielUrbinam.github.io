@@ -5,7 +5,7 @@ import velpetImage2 from "./assets/projects/Velpet/Velpet-ecomerce.webp";
 import perfomanceImage from "./assets/images/perfomance.webp";
 import dashboardImage from "./assets/projects/Dashboards/Dashboard.webp";
 import dashboardImage2 from "./assets/projects/Dashboards/Dashboard-2.webp";
-import portfolio from "./og-img.png"
+const portfolio = import.meta.env.BASE_URL + "og-img.png";
 
 gsap.registerPlugin(ScrollTrigger);
 
