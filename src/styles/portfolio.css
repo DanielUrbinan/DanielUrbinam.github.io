@@ -1824,6 +1824,11 @@ body {
   min-width: 0;
 }
 
+#projects .card-3 {
+  object-fit: cover;
+  scale: 1;
+  object-position: left;
+}
 #projects .du-cover {
   aspect-ratio: 1.35;
   position: relative;
