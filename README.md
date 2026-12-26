@@ -1,6 +1,6 @@
 # Daniel Urbina | Data Analyst & Web Developer
 
-![Daniel Urbina — Data Analyst & Web Developer](./public/og-img.png)
+![Daniel Urbina — Data Analyst & Web Developer](./og-img.png)
 
 I'm Daniel, a statistics student, data analyst and web developer.
 I built this portfolio to share how I approach problems, from
