@@ -1,7 +1,7 @@
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
-import velpetImage from "./assets/projects/velpet/velpet-imagen.webp";
-import velpetImage2 from "./assets/projects/velpet/Velpet-ecomerce.webp";
+import velpetImage from "./assets/projects/Velpet/Velpet-imagen.webp";
+import velpetImage2 from "./assets/projects/Velpet/Velpet-ecomerce.webp";
 import perfomanceImage from "./assets/images/perfomance.webp";
 import dashboardImage from "./assets/projects/Dashboards/Dashboard.webp";
 import dashboardImage2 from "./assets/projects/Dashboards/Dashboard-2.webp";
@@ -844,7 +844,7 @@ const projectsData = [
 
     live: "https://danielurbinan.github.io/Velpet/",
 
-    github: "",
+    github: "https://github.com/DanielUrbinan/Velpet",
     labels: {
     live: "Visit Website",
     github: "View Code"
