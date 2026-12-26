@@ -5,7 +5,7 @@ import velpetImage2 from "./assets/projects/Velpet/Velpet-ecomerce.webp";
 import perfomanceImage from "./assets/images/perfomance.webp";
 import dashboardImage from "./assets/projects/Dashboards/Dashboard.webp";
 import dashboardImage2 from "./assets/projects/Dashboards/Dashboard-2.webp";
-import portfolio from "./public/og-img.png"
+import portfolio from "./og-img.png"
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -915,6 +915,7 @@ const projectsData = [
     ],
 
     images: [portfolio],
+
 
     live: "",
 
