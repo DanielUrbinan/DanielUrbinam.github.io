@@ -13,7 +13,7 @@ a classifier handles unfamiliar images.
 | ------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
 | [Velpet](https://danielurbinan.github.io/Velpet/)                                                       | Designed a responsive storefront for pet owners. Product search and filters are in progress.                                 |
 | [Sales Performance Dashboard](https://github.com/DanielUrbinan/data-analytics-portfolio) | Used Power BI and Excel to compare sales trends, products and regions with illustrative data.                                |
-| [Video Game Character Classification](https://github.com/DanielUrbinan/fantasy-character-classifier)                                                              | Compared three models using precision, recall and F1-score. I'm automating the evaluation in Python with pandas and pathlib. |
+| [Video Game Character Classification](https://archetype-ai.streamlit.app/)                                                              | Compared three models using precision, recall and F1-score. I'm automating the evaluation in Python with pandas and pathlib. |
 | Interactive Personal Portfolio                                                                          | Built a filterable project gallery with keyboard and swipe navigation, responsive animations and a contact form.             |
 
 ## How I built the site
