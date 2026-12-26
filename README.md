@@ -57,5 +57,5 @@ If you fork this project, change the FormSubmit address in
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/daniel-urbina-6532981aa) ·
+[LinkedIn](https://www.linkedin.com/in/danielurbina1/) ·
 [Email](mailto:danielurbina4tob@gmail.com)
