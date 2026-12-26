@@ -760,7 +760,7 @@ const projectsData = [
       "PivotTables",
       "Data Modeling"
     ],
-    type: "Personal project · Data Analytics",
+    type: "Personal project · Data Analytics · Simulated business case",
     background:
       "radial-gradient(ellipse at 50% 40%, #315477, #142941)",
     palette: [
@@ -824,7 +824,7 @@ const projectsData = [
       "GSAP.Animation"
     ],
 
-    type: "Personal project · In progress",
+    type: "Personal project · Simulated business case",
 
     background:
       "radial-gradient(ellipse at 50% 40%, #728b75, #304a3e)",
