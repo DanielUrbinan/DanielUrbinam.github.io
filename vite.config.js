@@ -1,6 +1,6 @@
 import { defineConfig } from 'vite'
 
-// https://vite.dev/config/
 export default defineConfig({
-  devtools:false
+  devtools: false,
+  base: '/DanielUrbinam.github.io/'
 })
