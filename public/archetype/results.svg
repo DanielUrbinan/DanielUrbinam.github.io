@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 450" font-family="Arial,sans-serif" fill="#edf6ff">
+<rect width="960" height="450" fill="#0b1b2d"/>
+<text x="60" y="60" font-size="20" fill="#82def0" letter-spacing="3">CLIP V1   /   32 EXTERNAL IMAGES</text>
+<text x="60" y="119" font-size="39" font-weight="bold">Which characters did it recognize?</text>
+<g font-size="26">
+<text x="60" y="192">Civilian</text><text x="60" y="260">Combatant</text><text x="60" y="328">Creature</text>
+<path d="M250 183h495 M250 251h495 M250 319h495" stroke="#2b4156" stroke-width="28"/>
+<path d="M250 183h385 M250 319h346.5" stroke="#bde2c9" stroke-width="28"/>
+<path d="M250 251h266.54" stroke="#efbe77" stroke-width="28"/>
+<text x="780" y="192">7 / 9</text><text x="780" y="260">7 / 13</text><text x="780" y="328">7 / 10</text></g>
+<text x="60" y="383" fill="#9ebbd0" font-size="19">Bar length shows recall for each class.</text></svg>
