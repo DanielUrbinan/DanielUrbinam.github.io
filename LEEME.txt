@@ -1,0 +1,22 @@
+Daniel Urbina | Archetype
+
+Vista previa independiente
+Abre public/archetype/index.html. Puedes enviar el PDF de esa carpeta hoy.
+
+Integración en tu proyecto Vite
+1. Copia instalar-archetype.mjs y la carpeta public junto al index.html original. Si public existe, agrega solo la subcarpeta archetype. Conserva el resto.
+2. Abre la terminal de VS Code en esa carpeta y ejecuta
+   node instalar-archetype.mjs
+3. Ejecuta npm run dev y abre la URL que te indique Vite.
+4. En Projects > Machine Learning > Archetype, revisa las dos imágenes, las cuatro pestañas, la ficha y la descarga.
+5. Para compilar usa npm run build. Publica el contenido de dist con tu flujo habitual. La ruta base de Vite debe corresponder a tu sitio.
+
+El instalador conserva tus imágenes y estilos. Guarda index.html y src/portfolio.mjs en una carpeta de respaldo. Para deshacer el cambio restaura ambos archivos en sus respectivas rutas. Deja el respaldo fuera del repositorio público.
+
+Antes de publicar, conecta Get my resume al PDF de tu CV y sustituye YOUR-USERNAME en el enlace de GitHub. Comprueba las mayúsculas de la carpeta Velpet en HTML y velpet en JavaScript si usas un servidor Linux.
+
+CV · English
+Archetype | Python, CLIP, scikit-learn, Streamlit
+Built a fantasy character classifier and evaluated two CLIP prompt sets on 32 external images. Used confusion matrices to identify combatants as the hardest class and delivered an interactive Streamlit app.
+
+La app se ejecuta localmente. La página ofrece un caso de estudio y el código descargable. No se necesita un servidor Python para ver la ficha.
